@@ -1,5 +1,9 @@
 # agent-memory-core
 
+[![CI](https://github.com/zhoubiao188/agent-memory-core/actions/workflows/ci.yml/badge.svg)](https://github.com/zhoubiao188/agent-memory-core/actions/workflows/ci.yml)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
+![License MIT](https://img.shields.io/badge/license-MIT-green.svg)
+
 > 给 AI Agent 的长期记忆：不是「把聊天记录丢进向量库」，而是一套**可抽取、可合并、可遗忘、可引用、可审计**的生命周期。
 
 零运行时依赖（Python 3.10+ / SQLite），49 个离线测试，一条命令跑通跨会话记忆、事实冲突、用户遗忘和自动衰减。
