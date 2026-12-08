@@ -5,6 +5,8 @@
 ![License MIT](https://img.shields.io/badge/license-MIT-green.svg)
 
 > 给 AI Agent 的长期记忆：不是「把聊天记录丢进向量库」，而是一套**可抽取、可合并、可遗忘、可引用、可审计**的生命周期。
+>
+> 📖 配套实战文章：[别再把聊天记录塞进向量库：给 AI Agent 做一个可遗忘、可追溯的长期记忆系统](https://xie.infoq.cn/article/a2af5f054d3752bfc0c7690fa)
 
 零运行时依赖（Python 3.10+ / SQLite），49 个离线测试，一条命令跑通跨会话记忆、事实冲突、用户遗忘和自动衰减。
 
